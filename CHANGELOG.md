@@ -3,6 +3,13 @@ All notable changes to the "AMPScript" extension will be documented in this file
 
 Check [Keep a Changelog](http://keepachangelog.com/) for recommendations on how to structure this file.
 
+## [4.0.0] - 2026-08-21
+### Changed
+- Language support (syntax highlighting, completion, hover, diagnostics, formatting) is now provided by the SFMC Language Service extension (added as an extension dependency); removed the bundled AMPScript grammar, language configuration, and snippets.
+- AMPScript documents on the MCFS virtual filesystem are now mapped to the `ampscript` language, and Automation Script activities (`script.js`, which contain `<script runat="server">`-wrapped SSJS/SFMC content) to the `sfmc` language, so full language intelligence works on mcfs:// documents.
+### Removed
+- Removed the unused `axios` dependency.
+
 ## [3.0.6] - 2022-11-15
 - Support for Shared Dataextensions (only when connected to ENT BU)
 
